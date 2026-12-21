@@ -1,0 +1,1 @@
+"""LearnMate AI database package."""

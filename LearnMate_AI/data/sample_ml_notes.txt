@@ -1,0 +1,32 @@
+UNIT 1: Introduction to Machine Learning
+
+[Page 1]
+1. What is Machine Learning?
+Machine Learning (ML) is a subfield of Artificial Intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every single rule. Instead of writing fixed if-else statements, developers train an algorithm using historical examples so the system improves its accuracy over time.
+
+2. Supervised Learning
+Supervised learning is a machine learning technique where a model learns from a labeled dataset. A labeled dataset contains both input features (X) and the correct output answers (Y). The algorithm studies the relationship between inputs and outputs so that it can predict the right answer for new, unseen data.
+Common tasks in supervised learning include:
+- Classification: Predicting a discrete category (for example, marking an email as Spam or Not Spam).
+- Regression: Predicting a continuous numeric value (for example, predicting house prices based on area and location).
+
+[Page 2]
+3. Unsupervised Learning
+Unsupervised learning works with unlabeled data, meaning the dataset contains only inputs and no predefined correct answers. The goal is to discover hidden patterns, groupings, or structures inside the data.
+Common techniques include:
+- Clustering: Grouping similar data points together (for example, customer segmentation in e-commerce).
+- Dimensionality Reduction: Reducing the number of input features while keeping the most important information (for example, Principal Component Analysis or PCA).
+
+4. Overfitting and Underfitting
+Overfitting occurs when a model memorizes the training data too closely, including noise and minor fluctuations. As a result, it achieves very high accuracy on training data but performs poorly on new test data.
+Underfitting occurs when a model is too simple to capture the underlying trend of the data, causing poor performance on both training and test sets.
+Common ways to reduce overfitting include gathering more training data, simplifying the model, applying regularization, and using cross-validation.
+
+[Page 3]
+5. Model Evaluation Metrics
+For classification problems, accuracy measures the ratio of correct predictions to total predictions:
+Accuracy = (True Positives + True Negatives) / Total Predictions
+When classes are imbalanced, metrics such as Precision, Recall, and F1-Score are often more informative than raw accuracy.
+- Precision: Out of all items predicted as positive, how many are actually positive?
+- Recall: Out of all actual positive items, how many did the model correctly identify?
+- F1-Score: The harmonic mean of Precision and Recall.

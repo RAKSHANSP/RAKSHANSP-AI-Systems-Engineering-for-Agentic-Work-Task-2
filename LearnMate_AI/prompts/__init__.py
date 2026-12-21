@@ -1,0 +1,1 @@
+"""LearnMate AI prompts package."""
